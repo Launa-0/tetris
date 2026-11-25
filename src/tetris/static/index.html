@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>Neon Blocks — Tetris</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Neon Blocks 홈"><span class="brand-mark">▦</span> NEON<span>BLOCKS</span></a>
+      <div class="top-meta"><span class="live-dot"></span> ARCADE MODE <span class="divider">/</span> <span>PLAYER 01</span></div>
+    </header>
+    <section class="hero">
+      <div><p class="eyebrow">CLASSIC ARCADE · NO INSERT COIN</p><h1>NEON <span>BLOCKS</span></h1><p class="subtitle">쌓고, 맞추고, 최고 기록에 도전하세요.</p></div>
+      <div class="hero-badge"><span class="badge-star">✳</span><span>ENDLESS<br>MODE</span></div>
+    </section>
+    <section class="game-layout" aria-label="테트리스 게임">
+      <aside class="left-rail">
+        <div class="panel score-panel"><div class="panel-label">SCORE <span>◈</span></div><div class="score-value" id="score">000000</div><div class="score-rule"></div><div class="stat-line"><span>BEST</span><strong id="best">000000</strong></div></div>
+        <div class="panel stats-panel"><div class="panel-label">SESSION <span>⌁</span></div><div class="stat-line"><span>LEVEL</span><strong id="level">01</strong></div><div class="stat-line"><span>LINES</span><strong id="lines">00</strong></div></div>
+        <div class="panel controls-panel"><div class="panel-label">CONTROLS <span>⌨</span></div><div class="control-row"><span class="keycap">←</span><span class="keycap">→</span><span class="control-name">MOVE</span></div><div class="control-row"><span class="keycap">↑</span><span class="control-name">ROTATE</span></div><div class="control-row"><span class="keycap">↓</span><span class="control-name">SOFT DROP</span></div><div class="control-row"><span class="keycap wide">SPACE</span><span class="control-name">HARD DROP</span></div><div class="control-row"><span class="keycap">P</span><span class="keycap">ESC</span><span class="control-name">PAUSE</span></div><div class="control-row"><span class="keycap">C</span><span class="control-name">HOLD</span></div><div class="control-hint">WASD도 함께 사용할 수 있어요.</div></div>
+      </aside>
+      <div class="board-wrap"><div class="board-topline"><span><i class="live-dot"></i> GAME FIELD</span><span>10 × 20</span></div><div id="game-board" class="board" role="grid" aria-label="테트리스 보드"></div><div class="board-caption"><span>◆ <b>LEVEL <span id="level-caption">01</span></b></span><span>KEEP IT <b>STACKED</b> <span class="caption-star">✳</span></span></div></div>
+      <aside class="right-rail">
+        <div class="panel preview-panel"><div class="panel-label">NEXT UP <span>↘</span></div><div id="next-piece" class="mini-board" aria-label="다음 블록 미리보기"></div></div>
+        <div class="panel preview-panel hold-panel"><div class="panel-label">HOLD <span>⌑</span></div><div id="hold-piece" class="mini-board" aria-label="보관한 블록"></div></div>
+        <div class="panel tip-panel"><div class="tip-icon">✳</div><div class="tip-title">TIP OF THE DAY</div><p>긴 막대를 아껴두면 판을 뒤집는 한 수가 될지도!</p><span class="tip-tag">#TETRISSTRATEGY</span></div>
+      </aside>
+      <div id="overlay" class="overlay"><div class="overlay-card"><div class="overlay-icon" id="overlay-icon">✳</div><p class="eyebrow" id="overlay-kicker">READY PLAYER ONE?</p><h2 id="overlay-title">게임 시작</h2><p id="overlay-copy">블록을 쌓아 네온 라인을 완성하세요.</p><button id="primary-button" class="primary-button">게임 시작 <span>→</span></button><div class="overlay-hint">또는 <b>ENTER</b>를 누르세요</div></div></div>
+    </section>
+    <footer><span>© 2026 NEON BLOCKS CLUB</span><span>BUILT FOR THE LOVE OF THE GAME <b>✳</b></span></footer>
+  </main>
+  <script src="/static/game.js" defer></script>
+</body>
+</html>
